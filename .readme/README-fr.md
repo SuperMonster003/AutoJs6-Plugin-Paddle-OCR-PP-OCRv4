@@ -137,6 +137,7 @@ img.recycle();
 
 ###### 2026/11/04
 
+* `Correction` AutoJs6 ne pouvait pas activer certaines variantes du plugin
 * `Amelioration` Les icônes des informations d'application Android utilisent les illustrations et les fonds clairs et sombres d'Icon Studio, en conservant les images transparentes du centre de plugins et les choix du lanceur
 
 # v1.0.4
