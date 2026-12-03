@@ -3,7 +3,7 @@
   "repo_slug": "SuperMonster003/AutoJs6-Plugin-Paddle-OCR-PP-OCRv4",
   "icon_alt": "autojs6-plugin-paddle-ocr-pp-ocrv4-ic-launcher",
   "license_url": "{{ repo_url }}/blob/master/LICENSE",
-  "docs_ocr_url": "https://docs.autojs6.com/#/ocr",
+  "docs_ocr_url": "https://supermonster003.github.io/AutoJs6-Documentation/#/ocr",
   "paddleocr_url": "https://github.com/PaddlePaddle/PaddleOCR",
   "paddle2onnx_url": "https://github.com/PaddlePaddle/Paddle2ONNX",
   "plugin_ids": "paddle-ocr-pp-ocrv4-mobile\npaddle-ocr-pp-ocrv4-server\npaddle-ocr-pp-ocrv4-mobile-en",

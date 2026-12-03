@@ -201,7 +201,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 OCR 文件: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR 文件: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - PaddleOCR 官方專案: https://github.com/PaddlePaddle/PaddleOCR
 - Paddle2ONNX 專案: https://github.com/PaddlePaddle/Paddle2ONNX
 
